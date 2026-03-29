@@ -1,0 +1,21 @@
+{
+    "short_name": "Marketo",
+    "name": "Marketo - Compra y Vende",
+    "icons": [
+        {
+            "src": "https://lh3.googleusercontent.com/a/default-user",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "https://lh3.googleusercontent.com/a/default-user",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#ffffff",
+    "background_color": "#ffffff",
+    "orientation": "portrait"
+}

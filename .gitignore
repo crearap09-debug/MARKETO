@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env.local
+.idea/
+oracleJdk-26/
+errors.txt
+marketo.code-workspace
+.DS_Store
+*.log
